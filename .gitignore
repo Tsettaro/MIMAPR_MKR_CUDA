@@ -1,0 +1,12 @@
+build/
+/build-cuda/
+example_results/
+benchmark_optimized/
+benchmark_cuda/
+measurement/
+/lab1_cuda
+results_cuda/
+Makefile
+results/
+__pycache__/
+skills/
